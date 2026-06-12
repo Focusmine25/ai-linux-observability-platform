@@ -1,0 +1,38 @@
+===== SYSTEM REPORT =====
+Date: Thu Jun 11 11:11:52 MDT 2026
+
+UPTIME
+ 11:11:52 up  9:15,  1 user,  load average: 0.18, 0.37, 0.29
+
+MEMORY
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       2.2Gi       965Mi       3.0Mi       530Mi       1.4Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+DISK
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.33.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         238G  221G   18G  93% /usr/lib/wsl/drivers
+/dev/sdd       1007G  5.8G  950G   1% /
+none            1.9G   72K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.8M  1.9G   1% /init
+none            1.9G  872K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             238G  221G   18G  93% /mnt/c
+snapfuse        128K  128K     0 100% /snap/bare/5
+snapfuse         74M   74M     0 100% /snap/core22/2411
+snapfuse         92M   92M     0 100% /snap/gtk-common-themes/1535
+snapfuse         74M   74M     0 100% /snap/core22/2139
+snapfuse         51M   51M     0 100% /snap/snapd/25577
+snapfuse         50M   50M     0 100% /snap/snapd/26865
+snapfuse        132M  132M     0 100% /snap/ubuntu-desktop-installer/1286
+snapfuse        132M  132M     0 100% /snap/ubuntu-desktop-installer/1276
+tmpfs           376M  8.0K  376M   1% /run/user/0
+
+USERS
+root     pts/1        2026-06-10 15:11

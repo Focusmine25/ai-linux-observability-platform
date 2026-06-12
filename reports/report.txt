@@ -1,0 +1,3 @@
+SYSTEM HEALTH SUMMARY
+CPU information collected
+Disk information collected
